@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div id="hearts"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="thousands.m4a" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn">♫ Play Music</button>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcome" class="screen active">
+        <div class="welcome-card">
+            <div class="small-heart">♥</div>
+            <p class="subtitle">A little surprise for someone special</p>
+            <h1>For My Favorite Person</h1>
+            <p class="description">
+                I have something from my heart to share with you...
+            </p>
+            <button class="main-btn" onclick="startExperience()">
+                Open My Heart <span>♥</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- PROPOSAL SCREEN -->
+    <section id="proposal" class="screen">
+        <div class="proposal-card">
+
+            <p class="subtitle">A question from my heart</p>
+
+            <div class="photo-frame">
+                <img src="click.jpg" alt="Our Special Moment">
+                <span class="photo-heart">♥</span>
+            </div>
+
+            <h1>Every love story is beautiful...</h1>
+            <h2>But I want ours to be my favourite.</h2>
+
+            <p class="proposal-text">
+                I don't know what tomorrow holds,
+                but I want you in every tomorrow.
+            </p>
+
+            <h1 class="question">Will You Be Mine? ❤️</h1>
+
+            <div class="buttons">
+                <button class="yes-btn" onclick="sayYes()">YES, Forever ❤️</button>
+                <button class="no-btn" id="noBtn" onclick="sayNo()">No 🙈</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CELEBRATION SCREEN -->
+    <section id="celebration" class="screen">
+        <div class="celebration-card">
+            <div class="big-heart">❤️</div>
+            <p class="subtitle">My happiest moment</p>
+            <h1>You Made My World Beautiful!</h1>
+
+            <p class="celebration-text">
+                If I could choose again, I would still choose you.
+                Today, tomorrow and every lifetime.
+            </p>
+
+            <div class="letter-box" onclick="toggleLetter()">
+                <div class="envelope">💌</div>
+                <p>Tap to open your love letter</p>
+            </div>
+
+            <div id="letter" class="letter">
+                <h2>It's about youuu ❤️</h2>
+                <p>
+                    The first time I saw you, it wasn't love at first sight.
+                    But as time passed by, I began to notice you, your personality, your voice, your hair, your eyes,
+                    your humor, every segment of you. Every little detail, slowly but surely, showed me you were exactly
+                    what I needed.
+                    You turned out to be everything ki wished for !.
+                    The day, I saw youuu. You become my darling, princess, babe, love, pookie, everything.You are
+                    everything I have ever dreamed of and even more.You are both my answered prayers and my unexpected
+                    blessing.I have fallen for you. I am crazy about you. I am completely smitten.I want you. All of
+                    you. At your best and at your worst, and everything in between. I am going to be real with you. I am
+                    not going to make you promises that I cannot keep. I am not going to promise you the moon or the
+                    stars or the world. I am not going to say that I will never hurt you or that I will never make you
+                    cry or disappoint you. I am not going to say that we will never have any issues or that we will
+                    never disagree or argue. I am not going to say that I will keep you happy all the time. We will have
+                    our problems and our disagreements. It is part of human nature. I can, however, promise you this. I
+                    will be open with you. I will be honest with you. I will make time for you. I will consider you in
+                    every major life decision that I make. I will seek your advice and ask for your opinions on
+                    different matters. I will put your priorities above mine when I need to. I will give you the
+                    respect, attention and praise you deserve. I will be committed to you. I will be loyal to you, and
+                    to us. I will never give up on you. I will never give up on us. I want to care for you and be there
+                    for you when you need me. I want to motivate you and encourage you to be all that you can be. I want
+                    to spoil you with affection. I want to annoy you and then make it up to you later. I want to do
+                    silly things with you just for the fun of it. I want to flirt with you regularly and win your heart
+                    over and over again. I want to surprise you and fill your heart with joy in the ways that I can. I
+                    want to learn with you and grow with you. I want to grow old with you. Most of all, I want to
+                    experience life with you. Ultimately, what I'm trying to say is that I love you. I absolutely love
+                    you with all of my heart. And I will love you for as long as forever lasts.
+                </p>
+                <h3>Forever Yours ❤️</h3>
+            </div>
+
+            <button class="main-btn" onclick="showSurprise()">
+                One More Surprise ✨
+            </button>
+
+            <p id="surprise" class="surprise">
+
+                Arzha kiyaaa hai......
+                <br> <br>
+
+                Chalo aaj hum izhar Karte hai, <br>
+
+                Haan hum tumse pyaar Karte hai, <br>
+
+                Tasveer dekh kar tumhari haal Behaal karte hai, <br>
+
+                Mil jaye fursat tumhe duniya ki Uljhano se, <br>
+
+                Toh yaad kar lena kyuki hum tumse bohot pyaar karte hai.<br>
+            </p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

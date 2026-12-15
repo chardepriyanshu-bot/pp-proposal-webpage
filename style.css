@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #642533, transparent 45%),
+        linear-gradient(135deg, #170b16, #30101f, #170b16);
+    color: #fff4ed;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.background-glow {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: #ca7372;
+    filter: blur(170px);
+    opacity: .16;
+    top: 20%;
+    left: 30%;
+    pointer-events: none;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 18px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.screen.active {
+    display: flex;
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome-card,
+.proposal-card,
+.celebration-card {
+    width: 100%;
+    max-width: 700px;
+    padding: 50px 30px;
+    border: 1px solid rgba(230, 177, 157, .35);
+    border-radius: 25px;
+    background: rgba(255, 255, 255, .055);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 0 60px rgba(210, 75, 120, .13);
+}
+
+.small-heart {
+    font-size: 60px;
+    color: #e9a4a9;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.subtitle {
+    color: #e7b7a9;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+    margin: 15px 0;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(42px, 7vw, 68px);
+    color: #f3c4b4;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 12px 0;
+    color: #fff0e8;
+}
+
+.description,
+.proposal-text,
+.celebration-text {
+    color: #e5cdd0;
+    line-height: 1.9;
+    margin: 20px auto;
+    max-width: 500px;
+    font-size: 14px;
+}
+
+.main-btn,
+.yes-btn,
+.no-btn {
+    border: none;
+    padding: 15px 28px;
+    border-radius: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.main-btn,
+.yes-btn {
+    background: linear-gradient(135deg, #e5ad9b, #b75b79);
+    color: #2b1020;
+    box-shadow: 0 5px 25px rgba(222, 123, 151, .3);
+}
+
+.main-btn:hover,
+.yes-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 8px 35px rgba(222, 123, 151, .5);
+}
+
+.photo-frame {
+    width: 205px;
+    height: 205px;
+    padding: 7px;
+    margin: 25px auto;
+    border-radius: 50%;
+    border: 2px solid #e8b29e;
+    box-shadow: 0 0 35px rgba(226, 146, 157, .4);
+    position: relative;
+    animation: float 4s ease-in-out infinite;
+}
+
+.photo-frame img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.photo-heart {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: #b75b79;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.question {
+    font-size: 55px;
+    margin-top: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.no-btn {
+    background: #fff1eb;
+    color: #742b46;
+}
+
+.music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 1px solid #e5ad9b;
+    color: #f5cabb;
+    background: rgba(40, 12, 28, .8);
+    cursor: pointer;
+}
+
+.big-heart {
+    font-size: 75px;
+    animation: heartbeat 1.3s infinite;
+}
+
+.letter-box {
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #d99a9d;
+    border-radius: 15px;
+    cursor: pointer;
+    max-width: 280px;
+    background: rgba(255, 255, 255, .07);
+    transition: .3s;
+}
+
+.letter-box:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, .13);
+}
+
+.envelope {
+    font-size: 55px;
+}
+
+.letter {
+    display: none;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    background: #fff0e8;
+    color: #552239;
+    line-height: 1.9;
+    animation: fadeIn 1s;
+}
+
+.letter.show {
+    display: block;
+}
+
+.letter h2,
+.letter h3 {
+    color: #8c3c59;
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin: 10px;
+}
+
+.surprise {
+    display: none;
+    color: #f3c4b4;
+    margin-top: 20px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+}
+
+.surprise.show {
+    display: block;
+    animation: fadeIn 1s;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #eaa1b2;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 1;
+    animation: rise 7s linear forwards;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .welcome-card,
+    .proposal-card,
+    .celebration-card {
+        padding: 35px 18px;
+    }
+
+    .photo-frame {
+        width: 175px;
+        height: 175px;
+    }
+
+    .question {
+        font-size: 43px;
+    }
+
+    .music-btn {
+        top: 10px;
+        right: 10px;
+        font-size: 11px;
+    }
+}
